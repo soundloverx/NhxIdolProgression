@@ -15,12 +15,12 @@ namespace NhxIdolProgression
         {
             new[] { ("Wood", 50), ("GreydwarfEye", 10) },                                  // Wooden
             new[] { ("Bronze", 10), ("SurtlingCore", 1) },                                 // Bronze
-            new[] { ("Iron", 10), ("ElderBark", 5), ("SurtlingCore", 2) },                 // Iron
-            new[] { ("Silver", 10), ("FreezeGland", 5), ("Obsidian", 5) },                 // Silver
-            new[] { ("BlackMetal", 10), ("Needle", 2), ("Tar", 5) },                       // Black Metal
-            new[] { ("BlackMarble", 20), ("BugMeat", 10), ("Carapace", 10) },              // Black Marble
-            new[] { ("FlametalNew", 10), ("Grausten", 10), ("ProustitePowder", 2) },       // Flametal
-            new[] { ("Gold", 10), ("AncientCoin", 10), ("FrostCore", 1) }                  // Bloodgold
+            new[] { ("Iron", 10), ("ElderBark", 5), ("SurtlingCore", 1) },                 // Iron
+            new[] { ("Silver", 10), ("FreezeGland", 5), ("Obsidian", 1) },                 // Silver
+            new[] { ("BlackMetal", 10), ("Needle", 2), ("Tar", 1) },                       // Black Metal
+            new[] { ("BlackMarble", 20), ("BugMeat", 10), ("Carapace", 1) },                // Black Marble
+            new[] { ("FlametalNew", 10), ("Grausten", 10), ( "CharredBone", 2 ) },                                // Flametal
+            new[] { ("Gold", 10), ("AncientCoin", 10) }                                     // Bloodgold
         };
 
         internal static void Register()
